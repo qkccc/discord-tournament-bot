@@ -181,6 +181,11 @@ async def help6(ctx):
         inline=False,
     )
     embed.add_field(
+        name="レート戦ボード",
+        value="・**!レート戦パネル設置**: 実行したチャンネルにボードを設置します（管理者用）。\n「レート戦を始める」「やめる」を押すと、今レート戦中の人数が更新されます（名前は出ない匿名表示・4時間で自動終了）。\n「始める」を押すと、お知らせとパネルが一緒に投稿されます（メンションなし）。前のメッセージはパネルが外れてお知らせだけ残ります。",
+        inline=False,
+    )
+    embed.add_field(
         name="その他",
         value="・**@Bot名 [メッセージ]**: Gemini AIと会話します。\n・**/card**: Shadowverseのカード情報をランダム表示します。",
         inline=False,
